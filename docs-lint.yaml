@@ -2,6 +2,11 @@ docs_dir: docs
 assets_dir: assets
 summary: SUMMARY.md
 
+# Hidden pages: kept on disk, not in SUMMARY.md, not published
+exclude:
+  - deprecated
+  - smart-app-integration.md
+
 checks:
   warn_only:
     - title-mismatch

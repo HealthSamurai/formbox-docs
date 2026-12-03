@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: Connect Formbox to an EHR via SMART on FHIR so it can launch from the chart, use patient context, and keep the default UI behavior aligned with the SMART launch state.
 ---
 

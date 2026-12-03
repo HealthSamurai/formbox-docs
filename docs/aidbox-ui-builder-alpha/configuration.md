@@ -28,7 +28,7 @@ A global Configuration resource can be instantiated to serve as the system-wide 
 * `language`: The default language for the UI.
 * `translations`: Object containing [custom translations](configuration.md#translations) strings for the UI.
 * `theme`: An inlined copy of or reference to [QuestionnaireTheme](configuration.md#theme) object.
-* `smart-connect`: Reference to the `SDCSmartConnect` resource that describes the SMART on FHIR connection to a third-party EHR. See [SMART app integration](smart-app-integration.md).
+* `smart-connect`: Reference to the `SDCSmartConnect` resource that describes the SMART on FHIR connection to a third-party EHR.
 * `storage`: Storage configuration for attachments types
   * `account`: Reference to [storage resource](https://www.health-samurai.io/docs/aidbox/reference/system-resources-reference/core-module-resources)
     * `id`: id

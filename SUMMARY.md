@@ -51,7 +51,6 @@
       * [Request Interception](aidbox-ui-builder-alpha/request-interception.md)
     * [Configuration](aidbox-ui-builder-alpha/configuration.md)
     * [Forms multitenancy](aidbox-ui-builder-alpha/forms-multitenancy.md)
-    * [EHR integration via SMART on FHIR](aidbox-ui-builder-alpha/smart-app-integration.md)
     * [Integration with external terminology servers](aidbox-ui-builder-alpha/integration-with-external-terminology-servers.md)
     * [External Form Renderer in Builder Preview](aidbox-ui-builder-alpha/external-form-renderer.md)
     * [External FHIR servers as a data backend](aidbox-ui-builder-alpha/external-fhir-servers-as-a-data-backend.md)
