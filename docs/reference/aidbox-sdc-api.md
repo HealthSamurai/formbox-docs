@@ -31,7 +31,7 @@ NOTE: All parameters wrapped with `Parameters object`
 resourceType: Parameters
 parameter:
 - name:  [var-name]
-  value: [var-value]
+  value[x]: [var-value]
 ```
 {% endhint %}
 
@@ -603,11 +603,7 @@ issue:
 
 Renders a [Questionnaire](https://hl7.org/fhir/R4/questionnaire.html) or [QuestionnaireResponse](https://hl7.org/fhir/R4/questionnaireresponse.html) through a print template and returns HTML or PDF.
 
-How-to: [Liquid print templates](../aidbox-ui-builder-alpha/printing-forms/liquid-templates.md). Language: [Liquid template language](liquid-template-language.md). The older Selmer / `SDCPrintTemplate` path is documented under [Template-based PDF generation](../aidbox-ui-builder-alpha/printing-forms/template-based-pdf-generation.md).
-
-{% hint style="warning" %}
-These paths are **not** under `/fhir`. `POST /fhir/QuestionnaireResponse/$render` returns 404.
-{% endhint %}
+How-to: [Liquid print templates](../aidbox-ui-builder-alpha/printing-forms/liquid-templates.md). Language: [Liquid template language](liquid-template-language.md).
 
 ### URLs
 
@@ -617,7 +613,7 @@ POST [base]/fhir/QuestionnaireResponse/[id]/$render
 POST [base]/fhir/QuestionnaireResponse/$render
 ```
 
-Under multi-tenancy the same operations exist as `/Organization/[org-id]/aidbox/…`.
+Under multi-tenancy the same operations exist as `/Organization/[org-id]/fhir/…`.
 
 ### Parameters
 
@@ -628,7 +624,7 @@ NOTE: All parameters wrapped with `Parameters object`
 resourceType: Parameters
 parameter:
 - name:  [var-name]
-  value: [var-value]
+  value[x]: [var-value]
 ```
 {% endhint %}
 
@@ -637,10 +633,10 @@ parameter:
 | `purpose` | 0..1 | string | Pick the Library the form links for this purpose. Ignored if `template-id` is present. |
 | `format` | 0..1 | string | `"pdf"` → PDF. Anything else or unset → HTML. |
 | `liquid-template-id` | 0..1 | string | Render this `Library` explicitly. Wins over `purpose`. |
-| `template-id` | 0..1 | string | Render this `SDCPrintTemplate` (Selmer). If both engines resolve, Selmer wins. |
+| `template-id` | 0..1 | string | **Deprecated.** Render this `SDCPrintTemplate` (legacy Selmer template). If both engines resolve, Selmer wins. Use Liquid templates instead. |
 | `questionnaire` | 0..1 | Questionnaire | Inline form — QuestionnaireResponse operation only. |
 | `questionnaire-response` | 0..1 | QuestionnaireResponse | Inline response — QuestionnaireResponse operation only. |
-| `repeated-items-count` | 0..1 | integer | Default `1`. Selmer + Questionnaire only; ignored by Liquid. |
+| `repeated-items-count` | 0..1 | integer | **Deprecated.** Default `1`. Selmer + Questionnaire only; ignored by Liquid. |
 
 With no selector, the operation reports a missing template.
 

@@ -14,5 +14,4 @@ For machine printing, you can choose between two approaches depending on your ne
 
 * [**$print**](native-look-form-printing.md) **API** — prints forms in their original appearance, preserving the on-screen layout. Requires a headless browser. Best when you want a faithful replica of the form.
 * [**$render**](liquid-templates.md) **API** — prints forms from custom templates, with full control over layout and styling. Best when you need a tailored or standardized PDF.
-  * [**Liquid print templates**](liquid-templates.md) — HTML + FHIRPath, authored in the Liquid template editor. Prefer this for new templates.
-  * [**Selmer templates**](template-based-pdf-generation.md) — the older `$render` path, stored as `SDCPrintTemplate`.
+  * [**Liquid print templates**](liquid-templates.md) — HTML + FHIRPath, authored in the Liquid template editor.
