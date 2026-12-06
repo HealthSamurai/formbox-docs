@@ -1,4 +1,5 @@
 ---
+title: "Offline Forms: Fill In and Submit Offline"
 description: Fill out Formbox offline with local caching, auto-save, and submission when internet connection is restored.
 ---
 
