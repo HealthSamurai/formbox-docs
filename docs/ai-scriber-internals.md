@@ -1,4 +1,5 @@
 ---
+title: "AI Scriber: How Doctor Speech Becomes FHIR Data"
 description: Understand the browser agent loop, renderer tools, terminology lookup, and FHIR evidence behind AI Scriber.
 ---
 
