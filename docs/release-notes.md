@@ -1,6 +1,26 @@
 # Release Notes
 
-## September 2026 _`latest, 2609`_
+## November 2026 _`latest, 2611`_
+
+* **Formbox (formerly Aidbox Forms)**
+  * Moved the Formbox UI into Aidbox UI: forms, responses, and Liquid print templates are managed in the new [Forms section](aidbox-forms-interface.md#forms-section), and form packages are edited there in the [Package Designer](plan-definition-designer.md).
+  * Added Builder tabs for `SDCConfig` and `SDCVoiceAgent` in the Aidbox UI Resource editor, replacing the separate [Configurations](aidbox-forms-interface.md#configurations) and [Voice Agents](voice-agents.md#design-and-test-an-agent) pages.
+  * Numbered only answerable questions in the [NHS theme](aidbox-ui-builder-alpha/form-creation/nhs-look-and-feel.md) and showed question numbers on the review page.
+  * Removed the experimental speech-to-text widget, the legacy zen-based forms UI and backend, and the legacy `SDCDocument`, `SDCWorkflow`, `SDCWorkflowVersion`, `SDCAddendum`, `SDCFormVersion`, and `SDCFormMetadata` resources.
+
+## October 2026 _`stable, 2610`_
+
+* **Formbox (formerly Aidbox Forms)**
+  * Added [confidentiality settings](security-labels-in-forms.md) to the Form Builder: a form or an item can carry a confidentiality security label, responses inherit the form's labels, and masked answers are shown as access restricted in the renderer.
+  * Added [choice columns](aidbox-ui-builder-alpha/form-creation/how-to-guides/how-to-display-choice-options-in-columns.md) (`sdc-questionnaire-choiceColumn`): multi-column answer option selects with a column designer in the builder, including reference and ValueSet lookups.
+  * Improved [template-based extraction](aidbox-ui-builder-alpha/form-creation/data-extraction.md): merge PATCH support, a new id per repetition for root `allocateId`, and a template picker like the one for Liquid templates.
+  * `$populate` now resolves launch context references and reports FHIRPath evaluation failures instead of returning an empty answer.
+  * Preserved package identity when sharing [form packages](plan-definitions.md) and validated PlanDefinition conditions and prefills.
+  * Formbox uses the FHIR API when the Aidbox format is disabled.
+  * Fixed layout and `enableWhen` issues in grid, gtable, htable, and Choice Matrix widgets, and removed extra scrollbars from embedded renderer iframes.
+  * Completed locale translations.
+
+## September 2026 _`stable, 2609`_
 
 * **Formbox (formerly Aidbox Forms)**
   * Introduced [AI Scriber](ai-scriber.md) (alpha) to automatically fill forms from conversations, navigate Form Packages, look up terminology codes, and preserve evidence for generated answers.
