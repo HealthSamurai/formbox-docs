@@ -57,7 +57,7 @@ To send a form manually:
 
 ## Sending a package <a id="sending-a-plan-definition"></a>
 
-Use **Send** on a package row in the new Formbox UI to deliver the complete package through this workflow. The recipient follows one link, completes the enabled forms, and submits the package together. Reminders and completion tracking belong to the package run.
+Use **Send** on a package row in the [Forms section](../aidbox-forms-interface.md#forms-section) of Aidbox UI to deliver the complete package through this workflow. The recipient follows one link, completes the enabled forms, and submits the package together. Reminders and completion tracking belong to the package run.
 
 In **Responses**, the package row shows delivery details and supports **Cancel Sending**; expand it to inspect the individual responses. Integrations can use the [package email operations](../reference/plan-definition-api.md#send-a-plan-definition-by-email).
 

@@ -10,7 +10,7 @@ The Scriber works quietly. Its cursor shows where it is acting, and **Agent note
 
 ## Set up the Scriber
 
-An administrator must enable **Scriber** in **Configurations → Renderer → Flags** for the configuration used by your form. The setting is disabled by default. For resource-based configuration, set `form.enable-scriber` to `true` in an [SDCConfig resource](aidbox-ui-builder-alpha/configuration.md#configuration-resource-structure).
+An administrator must enable **Scriber** in **Renderer → Flags** on the **Builder** tab of the [configuration](aidbox-forms-interface.md#configurations) used by your form. The setting is disabled by default. For resource-based configuration, set `form.enable-scriber` to `true` in an [SDCConfig resource](aidbox-ui-builder-alpha/configuration.md#configuration-resource-structure).
 
 To use a custom configuration in a shared link, select it in **Share → SDC Config** or pass its reference when [generating the link](reference/aidbox-sdc-api.md#generate-a-link-to-a-questionnaireresponse-generate-link).
 

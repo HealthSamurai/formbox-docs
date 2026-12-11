@@ -10,7 +10,7 @@ Without it, those questionnaires need either the patient to fill a form or a hum
 
 The conversation is not a script and not a phone tree. The model is given the questionnaires and the patient context, and decides how to ask. There is no fixed first line: it writes its own greeting so it can use what the context told it.
 
-The Formbox **Voice Agents** UI is where you design an agent and test it by typing or talking to it. **`$call` is how an integration runs it in production.**
+The **Builder** tab of an `SDCVoiceAgent` in the Aidbox UI Resource editor is where you design an agent and test it by typing or talking to it. **`$call` is how an integration runs it in production.**
 
 ## The agent
 
@@ -155,7 +155,7 @@ Cartesia has been validated in the browser only; its phone path (μ-law 8 kHz) h
 
 ## Design and test an agent
 
-Open **Voice Agents** in the Formbox sidebar (`/ui/sdc/voice-agents`). This is the designer: it writes the same `SDCVoiceAgent` and `SDCVoicePrompt` resources an integration would create itself.
+Open **Resource browser → SDCVoiceAgent** in Aidbox UI (`/u/resource/SDCVoiceAgent`), then open an agent or create a new one. The **Builder** tab of the Resource editor is the designer: it writes the same `SDCVoiceAgent` and `SDCVoicePrompt` resources an integration would create itself.
 
 Design, in the editor tabs:
 

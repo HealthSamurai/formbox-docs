@@ -17,7 +17,7 @@ To use **form sharing**, you must explicitly [configure RSA private/public keys 
 
 ## Sharing a package <a id="sharing-a-plan-definition"></a>
 
-In the new Formbox UI, **Share** is also available on [package](../plan-definitions.md) rows. It creates one package run and a link for its recipient. Choose the subject and encounter when needed, set the link options, and copy the generated link or iframe code.
+In the [Forms section](../aidbox-forms-interface.md#forms-section) of Aidbox UI, **Share** is also available on [package](../plan-definitions.md) rows. It creates one package run and a link for its recipient. Choose the subject and encounter when needed, set the link options, and copy the generated link or iframe code.
 
 Integrations use [`PlanDefinition/[id]/$sdc-start-link`](../reference/plan-definition-api.md#create-a-run-and-link) to create a run and link together. To issue another link to an existing run, use `RequestGroup/[id]/$sdc-generate-link`. Each recipient should have a separate run; sharing the same link continues the same answers.
 

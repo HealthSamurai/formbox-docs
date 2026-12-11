@@ -4,7 +4,7 @@ description: Create, preview, and share form packages with the graph-based Packa
 
 # Package Designer
 
-The Package Designer in the new [Formbox UI](aidbox-forms-interface.md#new-ui) lets you arrange questionnaires into a [form package](plan-definitions.md), add enable-when rules, and prefill answers between forms.
+The Package Designer in the [Forms section](aidbox-forms-interface.md#forms-section) of Aidbox UI lets you arrange questionnaires into a [form package](plan-definitions.md), add enable-when rules, and prefill answers between forms.
 
 ## Create a package <a id="create-a-plan-definition"></a>
 

@@ -119,7 +119,7 @@ The example uses this `PlanDefinition`:
 * Nested actions, `definitionUri`, `dynamicValue`, `relatedAction`, and action timing are not supported. If specified, `selectionBehavior` must be `all`, `requiredBehavior` must be `must`, and `cardinalityBehavior` must be `single`.
 * Adaptive questionnaires are not supported in packages.
 
-The `plan-definition` type coding identifies the definition as a package in Formbox UI. The [Package Designer](../plan-definition-designer.md) writes this structure for you.
+The `plan-definition` type coding identifies the definition as a package in the Forms section of Aidbox UI. The [Package Designer](../plan-definition-designer.md) writes this structure for you.
 
 Starting a run stores references to the PlanDefinition and resolved questionnaires, including their versions when available. Keep referenced versions unchanged if existing runs must retain their original behavior. Updating a resource in place also changes what that reference resolves to.
 

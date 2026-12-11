@@ -18,6 +18,8 @@ The Formbox implements a FHIR-compliant Configuration resource that enables fine
 
 A global Configuration resource can be instantiated to serve as the system-wide default, applying to all Questionnaire resources unless explicitly overridden. The system supports configuration inheritance and overriding. When generating a shared form link, developers can specify a custom Configuration resource reference. This allows for context-specific rendering behavior, ensuring that the form presentation adheres to the designated configuration parameters. This architecture facilitates flexible, hierarchical configuration management, enabling both system-wide defaults and use-case specific customizations within the Formbox ecosystem.
 
+To edit a configuration in Aidbox UI, open **Resource browser → SDCConfig** and use the **Builder** tab of the Resource editor. See [Configurations](../aidbox-forms-interface.md#configurations).
+
 ### Configuration Resource Structure
 
 * `resourceType`: The type of the resource. Must be `SDCConfig`.
