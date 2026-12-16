@@ -41,19 +41,13 @@ This option is useful if you want to explore Formbox without running Aidbox loca
 ### 1. Create a license in Aidbox Portal
 
 1. Go to [Aidbox Portal](https://portal.health-samurai.io).
-2. Sign up for a new account or sign in to an existing one. You will be redirected to the Projects page. 
-3. Click on **New License** in the right upper corner to create new a license with:
+2. Sign up for a new account or sign in to an existing one. You will be redirected to the **Resources** tab of your organization.
+3. Click on **New resource** to create a new license with:
    - **Product**: `Aidbox`
-   - **License type**: `production` or `development`
-   - **License name**: any name you prefer
+   - **Usage**: `Development`
    - **Hosting**: `Sandbox`
-4. Select the Aidbox and FHIR versions for your sandbox instance:
- 
-   **Aidbox version**:
-   
-   `Edge` — the newest version, where new features become available first.
-   
-   `Latest` — the stable version, recommended if you prefer fewer defects and a more predictable setup.
+   - **Name**: any name you prefer
+4. Select the FHIR version for your sandbox instance:
 
    **FHIR version**:
 
@@ -61,20 +55,20 @@ This option is useful if you want to explore Formbox without running Aidbox loca
 
    If you do not have a required version yet, `4.0.1` (FHIR R4) is a common default choice.
 
-5. Click 'Create' to create a new Formbox instance. This may take a few minutes.
+5. Click `Create` to create a new Formbox instance. This may take a few minutes.
 
 ### 2. Open Formbox
 
-After the successful initialization of the new Formbox instance, you will be redirected to the starting page of the Aidbox Portal.
+After the successful initialization of the new Formbox instance, the portal opens its Aidbox web console.
 
 In the Aidbox web console on the left, click `Aidbox Forms` to launch Formbox.
 
 At this point, you can start exploring Formbox and continue to the Form Builder workflow described below.
 
 The next time you log in to the portal, after signing in successfully, follow these steps to access your previously created Formbox instance:
-1. Find your license in the Personal project licenses list.
-2. Open the license.
-3. In the Hosting section, click the URL link.
+1. Find your instance on the **Resources** tab of your organization.
+2. Open the instance.
+3. Click **Open**.
 
 ---
 
@@ -94,35 +88,25 @@ Use this option if you want to run Formbox as part of a local Aidbox setup.
 
 1. Go to [Aidbox Portal](https://portal.health-samurai.io).
 2. Sign up for a new account or sign in to an existing one.
-3. Click on **New License** in the right upper corner to create new a license with:
+3. Click on **New resource** to create a new license with:
    - **Product**: `Aidbox`
-   - **License type**: `production` or `development`
-   - **License name**: any name you prefer
+   - **Usage**: `Development` or `Production`
    - **Hosting**: `Self-hosted`
-4. Select the FHIR version for your sandbox instance:
-
-   **FHIR version**:
-   Choose the version your company or organization already uses for storing and exchanging healthcare data.
-   If you do not have a required version yet, `4.0.1` (FHIR R4) is a common default choice.
-
-{% hint style="info" %}
-In this setup, Aidbox version is set to Edge, as this is currently the only available option.
-{% endhint %}
-
-5. Click `Create` to initialize the process of the new Aidbox instance creation. 
+   - **Name**: any name you prefer
+4. Click `Create`. You will be redirected to the page of the new license.
 
 ### 2. Start Aidbox locally
 
-1. Follow steps 1–3 from the Aidbox guide to run a local Aidbox instance:
+1. On the license page, follow the steps of the **Run Aidbox locally** section: create a directory and run the command. The command downloads a Docker Compose file with your license and starts Aidbox.
+
+   The Aidbox guide describes the same setup in more detail:
 
 - [Run Aidbox locally](https://www.health-samurai.io/docs/aidbox/getting-started/run-aidbox-locally)
 
-2. Open `http://localhost:8080` in your browser and enter your login and password indicated on the Summary page.
+2. Open `http://localhost:8080` in your browser and enter the username and password shown on the license page.
 
 {% hint style="info" %}
-After the creation of your Aidbox instance complete, you can immediately find the login and password 
-for it in the Aidbox Portal on the Product Summary page (you will be redirected to it automatically after clicking on `Create`).  
-If you cannot find it, go to the **My Projects** page, open the newly created Aidbox instance, and view the credentials there.
+To find the username and password later, go to the **Resources** tab of your organization in the Aidbox Portal and open the license.
 {% endhint %}
 
 ### 3. Open Formbox and start designing forms
