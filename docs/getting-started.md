@@ -40,7 +40,7 @@ This option is useful if you want to explore Formbox without running Aidbox loca
 
 ### 1. Create a license in Aidbox Portal
 
-1. Go to [Aidbox Portal](https://aidbox.app/ui/portal#/signin).
+1. Go to [Aidbox Portal](https://portal.health-samurai.io).
 2. Sign up for a new account or sign in to an existing one. You will be redirected to the Projects page. 
 3. Click on **New License** in the right upper corner to create new a license with:
    - **Product**: `Aidbox`
@@ -92,7 +92,7 @@ Use this option if you want to run Formbox as part of a local Aidbox setup.
 
 ### 1. Create a license in Aidbox Portal
 
-1. Go to [Aidbox Portal](https://aidbox.app/ui/portal#/signin).
+1. Go to [Aidbox Portal](https://portal.health-samurai.io).
 2. Sign up for a new account or sign in to an existing one.
 3. Click on **New License** in the right upper corner to create new a license with:
    - **Product**: `Aidbox`
